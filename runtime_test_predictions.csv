@@ -1,0 +1,4 @@
+image_id,image_path,source_image_path,predicted_label,confidence,bbox_x1,bbox_y1,bbox_x2,bbox_y2
+1,C:\\temp\\img1.jpg,C:\\temp\\img1.jpg,plastic,0.93,10,20,110,180
+2,C:\\temp\\img2.jpg,C:\\temp\\img2.jpg,glass,0.61,30,40,140,220
+3,C:\\temp\\img3.jpg,C:\\temp\\img3.jpg,trash,0.22,50,60,160,240
